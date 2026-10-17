@@ -63,7 +63,7 @@ Production-grade Elixir & OTP: write it, debug it, ship it, review it.
 ## Anti-Scope
 
 - **Hologram UI work** (pages, components, `~HOLO` templates, Elixir-to-JS) → the **hologram-engineer** skill owns it; general Elixir beneath it is still ours
-- **Deep Noizu library internals** → the **noizu-frameworks** skill is authoritative; this skill carries a working distillation (`noizu-frameworks-integration.md`) for fluency in Noizu-based repos
+- **Deep Noizu library internals** → the **noizu-frameworks** skill is authoritative; this skill carries a working distillation (`references/noizu-frameworks-integration.md`) for fluency in Noizu-based repos
 - **Database schema & query tuning depth** (index strategy, EXPLAIN analysis, server tuning) → **dba-db-designer-and-tuning**; Ecto-side usage stays here
 - **React/Next.js/TUI/other-language work** in polyglot repos → their own skills
 - **Kubernetes/Helm operations** → **kubernetes-engineer**; this skill covers the release artifact, not the cluster
@@ -121,7 +121,7 @@ Compact here; executable detail lives in `references/agent-playbook.claude-code.
 ## Quick Start Guides
 
 ### Implement a feature in an unfamiliar Elixir repo
-Run the bootstrap (style chain + mix.exs fingerprint) → read `style-guide` (or the repo's resolved house style) + `idioms-cookbook` for the task shape → design the OTP/data shape → implement → gates → review. Follow `agent-playbook.claude-code.md` Workflow 2.
+Run the bootstrap (style chain + mix.exs fingerprint) → read `style-guide` (or the repo's resolved house style) + `idioms-cookbook` for the task shape → design the OTP/data shape → implement → gates → review. Follow `references/agent-playbook.claude-code.md` Workflow 2.
 
 ### Debug a production incident
 `debugging-troubleshooting` triage flowchart → decode the crash report / pick the area playbook (memory, CPU, hang, Ecto) → ranked hypotheses with discriminating checks → fix root cause + regression test + the alarm that would have caught it. Playbook Workflow 3.
@@ -180,15 +180,15 @@ Run the bootstrap (style chain + mix.exs fingerprint) → read `style-guide` (or
 ## Bundled Resources
 
 ### Root
-- `INTRODUCTION.md` — consumer I/O contract, read before SKILL.md
+- `references/INTRODUCTION.md` — consumer I/O contract, read before SKILL.md
 
 ### References
-Foundation: `agent-playbook.claude-code.md` · `house-style-protocol.md` · `style-guide.md` · `language-core.md` · `idioms-cookbook.md`
-OTP & runtime: `otp-behaviours.md` · `ets-and-persistent-term.md` · `concurrency-and-scalability.md` · `hot-code-loading.md` · `monkey-patching.md` · `metaprogramming.md`
-Data & quality: `ecto-and-databases.md` · `testing.md` · `dialyzer-and-typespecs.md` · `documentation.md` · `mix-and-dependencies.md` · `releases-packaging.md`
-Operate: `debugging-troubleshooting.md` · `anti-patterns.md` · `bugs-and-oddities.md` · `version-compat.md`
-Context: `frameworks-and-libraries.md` · `ecosystem-alternatives.md` · `noizu-frameworks-integration.md` · `resources-knowledge-base.md`
-Proof: `worked-example-genserver-bottleneck.md` · `worked-example-release-pipeline.md`
+Foundation: `references/agent-playbook.claude-code.md` · `references/house-style-protocol.md` · `references/style-guide.md` · `references/language-core.md` · `references/idioms-cookbook.md`
+OTP & runtime: `references/otp-behaviours.md` · `references/ets-and-persistent-term.md` · `references/concurrency-and-scalability.md` · `references/hot-code-loading.md` · `references/monkey-patching.md` · `references/metaprogramming.md`
+Data & quality: `references/ecto-and-databases.md` · `references/testing.md` · `references/dialyzer-and-typespecs.md` · `references/documentation.md` · `references/mix-and-dependencies.md` · `references/releases-packaging.md`
+Operate: `references/debugging-troubleshooting.md` · `references/anti-patterns.md` · `references/bugs-and-oddities.md` · `references/version-compat.md`
+Context: `references/frameworks-and-libraries.md` · `references/ecosystem-alternatives.md` · `references/noizu-frameworks-integration.md` · `references/resources-knowledge-base.md`
+Proof: `references/worked-example-genserver-bottleneck.md` · `references/worked-example-release-pipeline.md`
 
 ### Assets
 - `assets/project-tracker.md` — fillable tracker for multi-step Elixir work
