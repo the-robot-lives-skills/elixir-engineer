@@ -364,7 +364,7 @@ Elixir ≥1.14 deprecation context: calling `Application.get_env` in a module bo
 
 ## Secrets in Config
 
-✅ Correct — runtime.exs + env vars, injected by the platform (k8s Secret, systemd EnvironmentFile, Infisical/Vault):
+✅ Correct — runtime.exs + env vars, injected by the platform (k8s Secret, systemd EnvironmentFile, a secrets manager/Vault):
 
 ```elixir
 # config/runtime.exs

@@ -135,7 +135,7 @@ releases: [
 ]
 ```
 
-Providers run during release init, **before applications start** — the standard seam for Vault/Infisical/cloud-secret injection. A custom provider implements `init(args)` and calls `Config.Reader`/`Application.put_env` itself. Prefer env vars + runtime.exs over custom providers when a flat set of variables suffices — because providers are more moving parts (they ship in the release and fail at boot).
+Providers run during release init, **before applications start** — the standard seam for Vault / a secrets manager / cloud-secret injection. A custom provider implements `init(args)` and calls `Config.Reader`/`Application.put_env` itself. Prefer env vars + runtime.exs over custom providers when a flat set of variables suffices — because providers are more moving parts (they ship in the release and fail at boot).
 
 ### Runtime env var resolution pattern
 

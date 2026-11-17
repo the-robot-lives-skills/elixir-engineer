@@ -10,7 +10,7 @@ Check in order. **First file that exists wins** — it becomes the session's sty
 | Order | Candidate | Scope |
 |---|---|---|
 | 1 | `<repo-root>/.npl/house-style/elixir-style-guide.md` | This repo's style law |
-| 2 | `~/.config/npl/house-style/elixir-style-guide.md` | User-level NPL house style (XDG path) |
+| 2 | `~/.config/npl/house-style/elixir-style-guide.md` | User-level house style (XDG path) |
 | 3 | `~/config/npl/house-style/elixir-style-guide.md` | Legacy user-level path (no dot) |
 | 4 | This skill's `references/style-guide.md` | Built-in fallback |
 
