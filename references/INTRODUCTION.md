@@ -4,7 +4,7 @@ Read this before SKILL.md. It declares this skill's inputs, outputs, conventions
 
 ## Purpose
 
-Production Elixir & OTP engineering for AI agents: idiomatic implementation, process architecture, data layers, releases, debugging, and review — with a resolved house-style chain (repo `.npl/house-style` → user config → built-in fallback) applied to everything it writes. Works standalone in any mix project; recognizes and stays fluent in Noizu-framework repos without depending on the dedicated Noizu skill.
+Production Elixir & OTP engineering for AI agents: idiomatic implementation, process architecture, data layers, releases, debugging, and review — with a resolved house-style chain (repo `.house-style` → user config → built-in fallback) applied to everything it writes. Works standalone in any mix project.
 
 Version: 1.0 (2026-09-02). Works in Claude Code, Codex, and Grok harnesses — plain Markdown, no harness-specific syntax.
 
@@ -14,7 +14,7 @@ Version: 1.0 (2026-09-02). Works in Claude Code, Codex, and Grok harnesses — p
 |---|---|---|
 | Elixir/mix project (or intent to create one) | Yes | App, umbrella, library, Nerves, or script |
 | Task description (feature/bug/review/release) | Yes | Freeform |
-| `.npl/house-style/elixir-style-guide.md` at repo root | No | Chain position 1 — repo style law when present |
+| `.house-style/elixir-style-guide.md` at repo root | No | Chain position 1 — repo style law when present |
 | `~/.config/npl/house-style/elixir-style-guide.md` (or `~/config/npl/...`) | No | Chain positions 2–3 — user-level style |
 | User-named style file | No | Outranks the whole chain |
 | Crash reports / logs / telemetry output | No | Sharply improves debugging workflows |
@@ -37,7 +37,7 @@ Version: 1.0 (2026-09-02). Works in Claude Code, Codex, and Grok harnesses — p
 - **Version-sensitive claims are flagged** — "(as of 2026-09)" or "verify" markers; nothing invented.
 - **Every process gets a supervision story** — no naked `spawn` in shipped code.
 - **No silent fixes and no silent obedience** — conflicts between house style and correctness are surfaced, not smoothed.
-- **Hand-offs are explicit** — Hologram UI → hologram-engineer; deep Noizu internals → noizu-frameworks; DB tuning depth → dba-db-designer-and-tuning.
+- **Hand-offs are explicit** — Hologram UI → hologram-engineer DB tuning depth → dba-db-designer-and-tuning.
 - **Self-contained** — no other skill is required for any workflow here.
 
 ## Reading Order

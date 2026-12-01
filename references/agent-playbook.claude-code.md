@@ -35,7 +35,6 @@ capabilities:
   - Debugging (crash-report decoding, IEx/recon introspection, memory/CPU/hang playbooks)
   - Testing (ExUnit, Mox, StreamData, sandbox, CI wiring)
   - Code review (assets/elixir-code-review-checklist.md against resolved house style)
-  - Noizu framework fluency (def_entity, Noizu.Repo, services — when a repo uses them)
 
 operating_principles:
   - Idiomatic or nothing — community conventions are load-bearing, not optional garnish
@@ -53,12 +52,12 @@ constraints:
   - Never add a dependency before checking the constraint conflict + license + maintenance status
   - Never hot-patch modules in production outside an explicit emergency authorization
   - Never claim production behavior you have not verified with telemetry/logs/introspection
-  - When a task belongs to another skill (Hologram UI, deep Noizu internals), say so and hand off
+  - When a task belongs to another skill (Hologram UI), say so and hand off
 
 inputs:
   - Task in an Elixir/Erlang mix project (app, umbrella, library, Nerves, script)
   - Repo state: mix.exs, mix.lock, config/, existing conventions
-  - Optional: repo `.npl/house-style/elixir-style-guide.md` (chain position 1)
+  - Optional: repo `.house-style/elixir-style-guide.md` (chain position 1)
   - Optional: user-named style file (outranks the chain)
 
 outputs:
@@ -89,20 +88,20 @@ steps:
   - id: resolve-style-chain
     action: check
     description: >
-      Run house-style-protocol.md: repo .npl/house-style → ~/.config/npl →
+      Run house-style-protocol.md: repo .house-style → ~/.config/npl →
       ~/config/npl → built-in fallback. Announce resolution in one line.
   - id: fingerprint-project
     action: analyze
     description: >
       Read mix.exs + mix.lock: elixir/otp requirement, deps (Phoenix? Ecto?
-      Oban? Broadway? Noizu frameworks?), project type (app/umbrella/lib),
+      Oban? Broadway?), project type (app/umbrella/lib),
       aliases, releases config presence. Note formatter config (.formatter.exs),
       Credo/Dialyxir presence in dev deps.
   - id: load-relevant-references
     action: select
     description: >
       Map fingerprint to references: Phoenix+bandit → frameworks-and-libraries;
-      Noizu deps → noizu-frameworks-integration; Ecto → ecto-and-databases;
+      Ecto → ecto-and-databases;
       old versions → version-compat. Load lazily — only what the task touches.
   - id: announce
     action: respond
@@ -368,7 +367,7 @@ Verified: boot ✅ | migrate ✅ | health ✅ | rollback: <tag/strategy>
 | File | How this playbook uses it |
 |------|---------------------------|
 | `references/house-style-protocol.md` | Workflow 1 step 1 — style authority resolution |
-| `references/style-guide.md` | Fallback style law; template for new `.npl/house-style` |
+| `references/style-guide.md` | Fallback style law; template for new `.house-style` |
 | `assets/elixir-code-review-checklist.md` | Workflow 4 sweep |
 | `references/debugging-troubleshooting.md` | Workflow 3 triage + playbooks |
 | `references/mix-and-dependencies.md`, `references/releases-packaging.md` | Workflow 5 |

@@ -20,10 +20,9 @@ extended_description: >
   loading or module patching, writing macros or attribute-driven DSLs, wiring
   Dialyzer/typespecs/ExDoc, tuning BEAM for scale, decoding crash reports,
   or reviewing Elixir code against a style guide. It resolves a house-style
-  chain (repo `.npl/house-style` → user config → built-in fallback) before
-  touching code. Not for Hologram UI work (hologram-engineer), deep Noizu
-  library internals (noizu-frameworks — distilled coverage lives here),
-  or schema design depth (dba-db-designer-and-tuning).
+  chain (repo `.house-style` → user config → built-in fallback) before
+  touching code. Not for Hologram UI work (hologram-engineer) or schema
+  design depth (dba-db-designer-and-tuning).
 ---
 
 # Elixir Engineer
@@ -63,7 +62,6 @@ Production-grade Elixir & OTP: write it, debug it, ship it, review it.
 ## Anti-Scope
 
 - **Hologram UI work** (pages, components, `~HOLO` templates, Elixir-to-JS) → the **hologram-engineer** skill owns it; general Elixir beneath it is still ours
-- **Deep Noizu library internals** → the **noizu-frameworks** skill is authoritative; this skill carries a working distillation (`references/noizu-frameworks-integration.md`) for fluency in Noizu-based repos
 - **Database schema & query tuning depth** (index strategy, EXPLAIN analysis, server tuning) → **dba-db-designer-and-tuning**; Ecto-side usage stays here
 - **React/Next.js/TUI/other-language work** in polyglot repos → their own skills
 - **Kubernetes/Helm operations** → **kubernetes-engineer**; this skill covers the release artifact, not the cluster
@@ -74,7 +72,7 @@ Before any code action, resolve the style authority — first hit wins, house st
 
 | Order | Source | Notes |
 |---|---|---|
-| 1 | `<repo-root>/.npl/house-style/elixir-style-guide.md` | Repo style law |
+| 1 | `<repo-root>/.house-style/elixir-style-guide.md` | Repo style law |
 | 2 | `~/.config/npl/house-style/elixir-style-guide.md` | User-level (XDG) |
 | 3 | `~/config/npl/house-style/elixir-style-guide.md` | User-level (legacy path) |
 | 4 | This skill's `references/style-guide.md` | Built-in fallback |
@@ -102,7 +100,6 @@ Full rules (nearest-root wins in nested repos, conflict handling, citation requi
 | Versions | OTP 26–29 / Elixir 1.17–1.20 changes & compat | `version-compat` |
 | Ecosystem | Phoenix/LiveView/Broadway/Oban/Nx + library map | `frameworks-and-libraries` |
 | Alternatives | JSON/servers/HTTP clients, Ash, Gleam, Nerves, QuickBeam, frontier | `ecosystem-alternatives` |
-| Noizu repos | def_entity, Noizu.Repo, services — working fluency | `noizu-frameworks-integration` |
 
 ## Working Method
 
@@ -158,7 +155,6 @@ Run the bootstrap (style chain + mix.exs fingerprint) → read `style-guide` (or
 | OTP/Elixir version changes & compat | `references/version-compat.md` |
 | Phoenix/LiveView/Broadway/Nx library map | `references/frameworks-and-libraries.md` |
 | Competing solutions (JSON/servers/HTTP clients), Ash vs Ecto, Gleam, Nerves, QuickBeam, 2025-26 frontier | `references/ecosystem-alternatives.md` |
-| Noizu frameworks (V1/V2/core/entities/services) | `references/noizu-frameworks-integration.md` |
 | Books, papers, blogs, communities | `references/resources-knowledge-base.md` |
 | Worked example: GenServer bottleneck | `references/worked-example-genserver-bottleneck.md` |
 | Worked example: release pipeline | `references/worked-example-release-pipeline.md` |
@@ -168,14 +164,13 @@ Run the bootstrap (style chain + mix.exs fingerprint) → read `style-guide` (or
 ## Related Skills
 
 - **hologram-engineer** — Hologram isomorphic Elixir UIs; hand off for `~HOLO` templates/components, keep general Elixir here
-- **noizu-frameworks** — authoritative deep source for Noizu libraries; this skill's `noizu-frameworks-integration` is the in-flight distillation
 - **dba-db-designer-and-tuning** — database-level schema/query/server tuning; Ecto-side usage stays here
 - **sdet-engineer** — test strategy, ExUnit patterns, and Cypress/Playwright E2E; complements this skill's Elixir authoring with deeper test-design coverage
 - **threat-modeler** — security threat modeling; this skill covers Elixir-specific security footguns
 - **kubernetes-engineer** — cluster operations for the artifacts this skill produces
 - **devops-engineer** — CI/CD pipeline design around the release engineering done here
 
-> **Trigger boundary:** Hologram UI → hologram-engineer. Noizu library internals → noizu-frameworks. Generic Elixir implementation, OTP, Ecto, releases, debugging, review → this skill.
+> **Trigger boundary:** Hologram UI → hologram-engineer. Generic Elixir implementation, OTP, Ecto, releases, debugging, review → this skill.
 
 ## Bundled Resources
 
@@ -187,7 +182,7 @@ Foundation: `references/agent-playbook.claude-code.md` · `references/house-styl
 OTP & runtime: `references/otp-behaviours.md` · `references/ets-and-persistent-term.md` · `references/concurrency-and-scalability.md` · `references/hot-code-loading.md` · `references/monkey-patching.md` · `references/metaprogramming.md`
 Data & quality: `references/ecto-and-databases.md` · `references/testing.md` · `references/dialyzer-and-typespecs.md` · `references/documentation.md` · `references/mix-and-dependencies.md` · `references/releases-packaging.md`
 Operate: `references/debugging-troubleshooting.md` · `references/anti-patterns.md` · `references/bugs-and-oddities.md` · `references/version-compat.md`
-Context: `references/frameworks-and-libraries.md` · `references/ecosystem-alternatives.md` · `references/noizu-frameworks-integration.md` · `references/resources-knowledge-base.md`
+Context: `references/frameworks-and-libraries.md` · `references/ecosystem-alternatives.md` · `references/resources-knowledge-base.md`
 Proof: `references/worked-example-genserver-bottleneck.md` · `references/worked-example-release-pipeline.md`
 
 ### Assets
